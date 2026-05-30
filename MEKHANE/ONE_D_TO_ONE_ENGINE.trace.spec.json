@@ -1,0 +1,48 @@
+{
+  "name": "ONE_D_TO_ONE_ENGINE_TRACE",
+  "version": "v0.0",
+  "status": "CANON_FROZEN",
+  "date": "2026-04-11",
+  "purpose": "Deterministic replay format for the canonical 1D:1 16-dimensional engine.",
+  "state_shape": {
+    "vector_length": 16,
+    "value_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "trace_record": {
+    "tick": "integer",
+    "op_index": "integer",
+    "op": "string opcode",
+    "args": "object",
+    "pre_state_hash": "sha256 hex of pre-state JSON",
+    "post_state_hash": "sha256 hex of post-state JSON",
+    "pre_state": "16-length vector",
+    "post_state": "16-length vector"
+  },
+  "determinism_rules": [
+    "All state transitions are pure functions of prior state and instruction arguments.",
+    "No hidden state may be read or written.",
+    "Trace records must preserve pre-state and post-state.",
+    "State hashes are computed over canonical JSON serialization of the 16-length vector.",
+    "Replay must reproduce the same post_state_hash sequence."
+  ],
+  "bytecode": {
+    "encoding": "1-byte opcode followed by fixed-width arguments encoded as bytes or scaled integers",
+    "fixed_scale": 1000,
+    "opcodes": {
+      "SET": 1,
+      "ADD": 2,
+      "MUL": 3,
+      "CLAMP": 4,
+      "PULL": 5,
+      "PUSH": 6,
+      "SWAP": 7,
+      "STEP": 8,
+      "FAIL": 9,
+      "HEAL": 10,
+      "SERIALIZE": 11
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "program_name": "ONE_D_TO_ONE_ENGINE_SAMPLE_PROGRAM",
+  "opcode_map": {
+    "SET": 1,
+    "ADD": 2,
+    "MUL": 3,
+    "CLAMP": 4,
+    "PULL": 5,
+    "PUSH": 6,
+    "SWAP": 7,
+    "STEP": 8,
+    "FAIL": 9,
+    "HEAL": 10,
+    "SERIALIZE": 11
+  },
+  "bytecode": [
+    1,
+    14,
+    2,
+    198,
+    1,
+    8,
+    1,
+    24,
+    5,
+    14,
+    7,
+    0,
+    80,
+    6,
+    8,
+    13,
+    0,
+    50,
+    8,
+    10,
+    14,
+    11
+  ],
+  "bytecode_hex": "010e02c601080118050e07005006080d0032080a0e0b"
+}

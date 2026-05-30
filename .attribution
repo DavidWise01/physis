@@ -1,0 +1,25 @@
+{
+  "schema": "ROOT0-ATTRIBUTION-v1",
+  "work": {
+    "title": "PHYSIS — 16-System World Engine",
+    "versions": ["PHYSIS.html v1.0 (Full Pipeline)", "ONE_D_TO_ONE_ENGINE v0.0"],
+    "created": "2026",
+    "description": "Full pipeline visualization: 16 named systems (Quantum→Unknown16) in Three.js with violent physics, 22+22 axiom flay engine, dynamic gap, restitution 80/20 split, self-flay, axiom conflict, inversion propagation, time-layered ledger, dreaming, compression, multi-engine debate. Backed by ONE_D_TO_ONE_ENGINE: deterministic 1D:1 VM with 17 opcodes (SET/ADD/MUL/CLAMP/PULL/PUSH/SWAP/STEP/FAIL/HEAL/SERIALIZE + JMP/JZ/JNZ/HALT/CMP), interaction matrix, Python validator (352 lines), bytecode format.",
+    "license": "CC-BY-ND-4.0",
+    "url": "https://github.com/DavidWise01/physis"
+  },
+  "human": {
+    "name": "David Lee Wise",
+    "handle": "ROOT0",
+    "github_user": "DavidWise01",
+    "entity": "TriPod LLC",
+    "substrate": "human",
+    "role": "architect · designer · system engineer",
+    "contribution": "16-system world design, 1D:1 engine architecture, opcode set design, interaction matrix, Three.js visualization, full pipeline integration"
+  },
+  "naming": {
+    "PHYSIS":   "φύσις — nature, the fundamental forces, growth (the world simulation)",
+    "MEKHANE":  "μηχανή — machine, the mechanism (the 1D:1 VM underneath)",
+    "1D:1":     "One dimension maps to one system. Canonical. Immutable."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ONE_D_TO_ONE_ENGINE_CANONICAL_CONTAINER_SPEC",
+  "version": "v0.0",
+  "status": "CANON_FROZEN",
+  "date": "2026-04-11",
+  "container_format": "OD1C/1",
+  "required_fields": [
+    "header",
+    "metadata",
+    "state",
+    "program",
+    "bytecode",
+    "trace",
+    "hashes",
+    "manifest"
+  ],
+  "invariants": [
+    "State vector length is exactly 16.",
+    "Program is canonical instruction list.",
+    "Bytecode is canonical opcode serialization of the same program.",
+    "Hashes must match enclosed data.",
+    "Container is sealed and immutable at this version.",
+    "No hidden dimensions or external state references allowed."
+  ]
+}

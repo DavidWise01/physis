@@ -1,0 +1,44 @@
+{
+  "name": "ONE_D_TO_ONE_ENGINE_CONTROL_FLOW",
+  "version": "v0.0",
+  "status": "CANON_FROZEN",
+  "date": "2026-04-11",
+  "purpose": "Canonical control-flow extension for the direct 1D:1 engine.",
+  "new_primitives": [
+    "JMP",
+    "JZ",
+    "JNZ",
+    "HALT",
+    "CMP_LT",
+    "CMP_GT"
+  ],
+  "flag_model": {
+    "zero": "set by CMP_LT/CMP_GT comparisons",
+    "halted": "set by HALT"
+  },
+  "rules": [
+    "Instruction pointer advances linearly unless changed by JMP/JZ/JNZ.",
+    "Comparisons only read the current 16-length vector.",
+    "HALT terminates execution deterministically.",
+    "Trace must include ip and flags at every step."
+  ],
+  "opcode_map": {
+    "SET": 1,
+    "ADD": 2,
+    "MUL": 3,
+    "CLAMP": 4,
+    "PULL": 5,
+    "PUSH": 6,
+    "SWAP": 7,
+    "STEP": 8,
+    "FAIL": 9,
+    "HEAL": 10,
+    "SERIALIZE": 11,
+    "JMP": 12,
+    "JZ": 13,
+    "JNZ": 14,
+    "HALT": 15,
+    "CMP_LT": 16,
+    "CMP_GT": 17
+  }
+}

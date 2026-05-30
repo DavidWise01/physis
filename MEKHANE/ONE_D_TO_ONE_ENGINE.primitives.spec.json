@@ -1,0 +1,97 @@
+{
+  "name": "ONE_D_TO_ONE_ENGINE",
+  "version": "v0.0-primitives",
+  "status": "CANON_FROZEN",
+  "date": "2026-04-11",
+  "model": "1D:1",
+  "dimensions": [
+    {
+      "d": 1,
+      "name": "Quantum"
+    },
+    {
+      "d": 2,
+      "name": "Atomic"
+    },
+    {
+      "d": 3,
+      "name": "Carbon"
+    },
+    {
+      "d": 4,
+      "name": "Synth"
+    },
+    {
+      "d": 5,
+      "name": "Time"
+    },
+    {
+      "d": 6,
+      "name": "Gravity"
+    },
+    {
+      "d": 7,
+      "name": "Coherence"
+    },
+    {
+      "d": 8,
+      "name": "Entropy"
+    },
+    {
+      "d": 9,
+      "name": "Information"
+    },
+    {
+      "d": 10,
+      "name": "Love"
+    },
+    {
+      "d": 11,
+      "name": "Judgment"
+    },
+    {
+      "d": 12,
+      "name": "Meaning"
+    },
+    {
+      "d": 13,
+      "name": "Identity"
+    },
+    {
+      "d": 14,
+      "name": "Root0"
+    },
+    {
+      "d": 15,
+      "name": "Diaspora"
+    },
+    {
+      "d": 16,
+      "name": "Unknown16"
+    }
+  ],
+  "primitives": {
+    "interaction_matrix": {
+      "shape": [
+        16,
+        16
+      ],
+      "meaning": "matrix[to][from] is influence of source dimension on target dimension per step",
+      "diagonal_allowed": true
+    },
+    "failure_recovery": {
+      "shape": "per-dimension thresholds and effects",
+      "meaning": "each dimension has one failure state and one recovery state"
+    },
+    "instruction_set": {
+      "shape": "small VM-style opcodes",
+      "meaning": "direct manipulations of the 16-length state vector"
+    }
+  },
+  "invariants": [
+    "State is always a 16-length vector.",
+    "No hidden dimensions may be introduced.",
+    "All new behavior must be expressible through the existing 16 dimensions.",
+    "Interaction matrix, failure/recovery, and instruction set are canonical primitives."
+  ]
+}

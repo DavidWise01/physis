@@ -1,0 +1,132 @@
+{
+  "name": "ONE_D_TO_ONE_ENGINE_CONTAINER",
+  "version": "v0.0",
+  "status": "CANON_FROZEN",
+  "date": "2026-04-11",
+  "format": "OD1C/1",
+  "description": "Canonical sealed container for the 1D:1 engine. Holds state, program, bytecode, trace, metadata, and integrity hashes.",
+  "header": {
+    "engine_name": "ONE_D_TO_ONE_ENGINE",
+    "engine_version": "v0.0",
+    "state_shape": 16,
+    "container_format": "OD1C/1",
+    "sealed": true
+  },
+  "metadata": {
+    "authoring_mode": "canonical",
+    "notes": "Single sealed machine artifact. No hidden dimensions. Root0=d14. Unknown16=d16."
+  },
+  "state": [
+    0.5,
+    0.48,
+    0.62,
+    0.57,
+    0.44,
+    0.52,
+    0.59,
+    0.28,
+    0.61,
+    0.33,
+    0.55,
+    0.58,
+    0.6,
+    0.71,
+    0.47,
+    0.5
+  ],
+  "program": [
+    {
+      "op": "CMP_GT",
+      "d": 14,
+      "value": 0.7
+    },
+    {
+      "op": "JZ",
+      "target": 4
+    },
+    {
+      "op": "PULL",
+      "src": 14,
+      "dst": 7,
+      "weight": 0.08
+    },
+    {
+      "op": "JMP",
+      "target": 5
+    },
+    {
+      "op": "HEAL",
+      "d": 14
+    },
+    {
+      "op": "STEP"
+    },
+    {
+      "op": "HALT"
+    }
+  ],
+  "bytecode": {
+    "encoding": "fixed opcode + fixed-width args",
+    "opcode_map": {
+      "SET": 1,
+      "ADD": 2,
+      "MUL": 3,
+      "CLAMP": 4,
+      "PULL": 5,
+      "PUSH": 6,
+      "SWAP": 7,
+      "STEP": 8,
+      "FAIL": 9,
+      "HEAL": 10,
+      "SERIALIZE": 11,
+      "JMP": 12,
+      "JZ": 13,
+      "JNZ": 14,
+      "HALT": 15,
+      "CMP_LT": 16,
+      "CMP_GT": 17
+    },
+    "data": [
+      17,
+      14,
+      2,
+      188,
+      13,
+      4,
+      5,
+      14,
+      7,
+      0,
+      80,
+      12,
+      5,
+      10,
+      14,
+      8,
+      15
+    ],
+    "hex": "110e02bc0d04050e0700500c050a0e080f"
+  },
+  "trace": [],
+  "hashes": {
+    "state_hash": "7470065e6031f6303ed33b6d7004f2b10d86ddef586745e489116931517d1a91",
+    "program_hash": "8d89d1aba51774d1ecb3ffd6734f6f0a56a5a3af4734dc16b1d0292afa35a680",
+    "bytecode_hash": "e4219f75d65b7d993132747224c697d90531522afffb80c92e68f16e488ee3e2",
+    "container_hash_pretrace": "443f1997f2841324360b0e4033a33639955e4227830260aa51f1051c66a14f7b"
+  },
+  "manifest": {
+    "required_sections": [
+      "header",
+      "metadata",
+      "state",
+      "program",
+      "bytecode",
+      "trace",
+      "hashes",
+      "manifest"
+    ],
+    "integrity_rule": "All listed section hashes must verify before execution.",
+    "execution_rule": "Program must execute only against the enclosed 16-length state vector.",
+    "mutation_rule": "Any mutation creates a new container version."
+  }
+}
